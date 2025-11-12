@@ -22,9 +22,9 @@ overlay.addEventListener('click', function () {
   overlay.classList.add('hidden');
 });
 
-// document.addEventListener('keydown', function (e) {
-//   if (e.key === 'Escape' && !form.classList.contains('hidden')) {
-//     form.classList, add('hidden');
-//     overlay.classList.add('hidden');
-//   }
-// });
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && !form.classList.contains('hidden')) {
+    form.classList, add('hidden');
+    overlay.classList.add('hidden');
+  }
+});
